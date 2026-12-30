@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 function QuoteCTA() {
   return (
     <section className="w-full py-16 md:py-24 bg-[#176B45]">
@@ -16,12 +17,11 @@ function QuoteCTA() {
           your organisation.
         </p>
 
-        <a
-          href="/request-quote"
+        <Link to ="/request-quote"
           className="inline-block mt-8 rounded-lg bg-white px-7 py-3 font-semibold text-[#176B45] transition-all duration-300 ease-out hover:-translate-y-1 hover:bg-[#E8F5EE] hover:shadow-lg active:translate-y-0 motion-reduce:transition-none"
         >
           Request a Quote
-        </a>
+        </Link>
       </div>
     </section>
   );
